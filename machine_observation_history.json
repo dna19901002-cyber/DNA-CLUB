@@ -1821,6 +1821,72 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261130",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "002558",
+          "name": "巨人网络",
+          "reference_price": 19.37,
+          "rank": 1,
+          "score": 80,
+          "reference_time": "20261130 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261130 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 20.71,
+            "down_limit": 16.95
+          }
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "reference_price": 9.24,
+          "rank": 2,
+          "score": 74,
+          "reference_time": "20261130 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261130 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 9.68,
+            "down_limit": 7.92
+          }
+        }
+      ],
+      "source_snapshot_sha256": "2817e913ac11df58f8f9e85fc57546b571a8b768bde8a89686cf7a5a33332ea1",
+      "snapshot_time": "2026-11-30T14:50:14.643406+08:00",
+      "recorded_at_cn": "2026-11-30T14:50:14.652208+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -10099,8 +10165,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 54,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 56,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 54,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
