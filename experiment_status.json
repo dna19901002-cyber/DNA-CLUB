@@ -50,13 +50,13 @@
   "selection_audit": {
     "schema": "ashare-experiment-selection-audit-v1",
     "strategy_version": "V1.2",
-    "checked_at_cn": "2026-12-01T09:49:45.369981+08:00",
-    "trade_date": "20261130",
+    "checked_at_cn": "2026-12-01T14:54:00.379050+08:00",
+    "trade_date": "20261201",
     "groups": {
       "A": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "17dd80931963f1ac2d148424a5f785bcff4f50962b3ac13aa2a8863cdf7b3923",
+        "expected_snapshot_sha256": "b1eeb3ddea727324470c76f42ff87b4a64ae31cc5f63f31417605e91e994936b",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -64,7 +64,7 @@
       "BC": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "2817e913ac11df58f8f9e85fc57546b571a8b768bde8a89686cf7a5a33332ea1",
+        "expected_snapshot_sha256": "446685f027374e6ead67cad925ab14a2dfbb38bf0d9b50632a2bf6ab8fd5c37f",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -80,17 +80,17 @@
     "market_data_health": {
       "A": {
         "state": "USABLE",
-        "trade_date": "20261130",
+        "trade_date": "20261201",
         "run_context": "LIVE",
-        "snapshot_sha256": "17dd80931963f1ac2d148424a5f785bcff4f50962b3ac13aa2a8863cdf7b3923",
-        "data_quality_state": "DEGRADED_CAPABILITY",
+        "snapshot_sha256": "b1eeb3ddea727324470c76f42ff87b4a64ae31cc5f63f31417605e91e994936b",
+        "data_quality_state": "COMPLETE_FOR_FAILED_GATE",
         "selection_state_used_as_market_health": false
       },
       "BC": {
         "state": "USABLE",
-        "trade_date": "20261130",
+        "trade_date": "20261201",
         "run_context": "LIVE_EXPERIMENT",
-        "snapshot_sha256": "2817e913ac11df58f8f9e85fc57546b571a8b768bde8a89686cf7a5a33332ea1",
+        "snapshot_sha256": "446685f027374e6ead67cad925ab14a2dfbb38bf0d9b50632a2bf6ab8fd5c37f",
         "data_quality_state": "USABLE_WITH_DECLARED_LIMITATIONS",
         "selection_state_used_as_market_health": false
       }
