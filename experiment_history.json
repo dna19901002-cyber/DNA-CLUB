@@ -6975,17 +6975,231 @@
       "gross_return": null,
       "estimated_net_return": null,
       "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261202",
+      "strategy_group": "A",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.01445402143197505,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5661,
+          "valid_trading_stocks": 5575,
+          "advance": 3707,
+          "decline": 1687,
+          "flat": 181,
+          "advance_ratio": 0.664932735426009,
+          "total_amount_yuan": 1748229969000.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "non_a_share": 79,
+            "active_listing_metadata_unconfirmed": 1
+          }
+        },
+        "turnover": {
+          "actual": 1748229969000.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.664932735426009,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "PASS",
+      "candidate_codes": [
+        "002037",
+        "600278",
+        "000812",
+        "002368",
+        "002868",
+        "601360",
+        "002398",
+        "300235",
+        "600702",
+        "000596"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 0,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261202",
+      "strategy_group": "B",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.01445402143197505,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5661,
+          "valid_trading_stocks": 5575,
+          "advance": 3707,
+          "decline": 1687,
+          "flat": 181,
+          "advance_ratio": 0.664932735426009,
+          "total_amount_yuan": 1748229969000.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "non_a_share": 79,
+            "active_listing_metadata_unconfirmed": 1
+          }
+        },
+        "turnover": {
+          "actual": 1748229969000.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.664932735426009,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "PASS",
+      "candidate_codes": [
+        "002037",
+        "600278",
+        "000812",
+        "002368",
+        "002868",
+        "601360",
+        "002398",
+        "300235",
+        "600702",
+        "000596"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 0,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261202",
+      "strategy_group": "C",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.01445402143197505,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5661,
+          "valid_trading_stocks": 5575,
+          "advance": 3707,
+          "decline": 1687,
+          "flat": 181,
+          "advance_ratio": 0.664932735426009,
+          "total_amount_yuan": 1748229969000.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "non_a_share": 79,
+            "active_listing_metadata_unconfirmed": 1
+          }
+        },
+        "turnover": {
+          "actual": 1748229969000.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.664932735426009,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "MACHINE_PROPOSAL_OBSERVATION",
+      "candidate_codes": [
+        "002037",
+        "600278"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 2,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
     }
   ],
   "comparison": {
     "A": {
-      "sample_days": 48,
-      "allowed_trading_days": 9,
-      "allowed_day_ratio": 0.1875,
+      "sample_days": 49,
+      "allowed_trading_days": 10,
+      "allowed_day_ratio": 0.20408163265306123,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
       "observation_proposal_count": 0,
-      "unreliable_or_incomplete_count": 48,
+      "unreliable_or_incomplete_count": 49,
       "win_rate": null,
       "average_net_return": null,
       "payoff_ratio": null,
@@ -6998,13 +7212,13 @@
       "conclusion": "INSUFFICIENT_SAMPLE_NO_STRATEGY_SUPERIORITY_CLAIM"
     },
     "B": {
-      "sample_days": 31,
-      "allowed_trading_days": 12,
-      "allowed_day_ratio": 0.3870967741935484,
+      "sample_days": 32,
+      "allowed_trading_days": 13,
+      "allowed_day_ratio": 0.40625,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
       "observation_proposal_count": 0,
-      "unreliable_or_incomplete_count": 31,
+      "unreliable_or_incomplete_count": 32,
       "win_rate": null,
       "average_net_return": null,
       "payoff_ratio": null,
@@ -7017,13 +7231,13 @@
       "conclusion": "INSUFFICIENT_SAMPLE_NO_STRATEGY_SUPERIORITY_CLAIM"
     },
     "C": {
-      "sample_days": 31,
+      "sample_days": 32,
       "allowed_trading_days": 0,
       "allowed_day_ratio": 0.0,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
-      "observation_proposal_count": 58,
-      "unreliable_or_incomplete_count": 31,
+      "observation_proposal_count": 60,
+      "unreliable_or_incomplete_count": 32,
       "win_rate": null,
       "average_net_return": null,
       "payoff_ratio": null,
@@ -7052,9 +7266,9 @@
   "automated_trading": false,
   "observation_progress": {
     "first_observed_trade_date": "20261020",
-    "last_observed_trade_date": "20261201",
-    "observed_sessions": 31,
-    "consecutive_usable_sessions": 24,
+    "last_observed_trade_date": "20261202",
+    "observed_sessions": 32,
+    "consecutive_usable_sessions": 25,
     "target_sessions": 20,
     "missing_sessions": [],
     "degraded_sessions": [

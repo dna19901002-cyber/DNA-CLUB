@@ -1953,6 +1953,72 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261202",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "002037",
+          "name": "保利联合",
+          "reference_price": 7.5,
+          "rank": 1,
+          "score": 77,
+          "reference_time": "20261202 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261202 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 7.99,
+            "down_limit": 6.53
+          }
+        },
+        {
+          "code": "600278",
+          "name": "东方创业",
+          "reference_price": 5.99,
+          "rank": 2,
+          "score": 77,
+          "reference_time": "20261202 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261202 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 6.31,
+            "down_limit": 5.17
+          }
+        }
+      ],
+      "source_snapshot_sha256": "8252776aa58f2e193bb8e748dc19855c98b245e6297d52dc8b56c10228ffff11",
+      "snapshot_time": "2026-12-02T14:50:27.779529+08:00",
+      "recorded_at_cn": "2026-12-02T14:50:27.787428+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -10771,8 +10837,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 58,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 60,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 58,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
