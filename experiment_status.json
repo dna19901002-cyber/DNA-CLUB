@@ -50,13 +50,13 @@
   "selection_audit": {
     "schema": "ashare-experiment-selection-audit-v1",
     "strategy_version": "V1.2",
-    "checked_at_cn": "2026-12-02T09:49:45.355439+08:00",
-    "trade_date": "20261201",
+    "checked_at_cn": "2026-12-02T14:55:05.363932+08:00",
+    "trade_date": "20261202",
     "groups": {
       "A": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "b1eeb3ddea727324470c76f42ff87b4a64ae31cc5f63f31417605e91e994936b",
+        "expected_snapshot_sha256": "686b13a8b0e95fc804210fedfbeecb697456727773eb1141f7eb6ca457985dd8",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -64,7 +64,7 @@
       "BC": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "446685f027374e6ead67cad925ab14a2dfbb38bf0d9b50632a2bf6ab8fd5c37f",
+        "expected_snapshot_sha256": "8252776aa58f2e193bb8e748dc19855c98b245e6297d52dc8b56c10228ffff11",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -80,17 +80,17 @@
     "market_data_health": {
       "A": {
         "state": "USABLE",
-        "trade_date": "20261201",
+        "trade_date": "20261202",
         "run_context": "LIVE",
-        "snapshot_sha256": "b1eeb3ddea727324470c76f42ff87b4a64ae31cc5f63f31417605e91e994936b",
-        "data_quality_state": "COMPLETE_FOR_FAILED_GATE",
+        "snapshot_sha256": "686b13a8b0e95fc804210fedfbeecb697456727773eb1141f7eb6ca457985dd8",
+        "data_quality_state": "DEGRADED_CAPABILITY",
         "selection_state_used_as_market_health": false
       },
       "BC": {
         "state": "USABLE",
-        "trade_date": "20261201",
+        "trade_date": "20261202",
         "run_context": "LIVE_EXPERIMENT",
-        "snapshot_sha256": "446685f027374e6ead67cad925ab14a2dfbb38bf0d9b50632a2bf6ab8fd5c37f",
+        "snapshot_sha256": "8252776aa58f2e193bb8e748dc19855c98b245e6297d52dc8b56c10228ffff11",
         "data_quality_state": "USABLE_WITH_DECLARED_LIMITATIONS",
         "selection_state_used_as_market_health": false
       }
@@ -105,7 +105,7 @@
   "latest_experiment_trade_date": "20261202",
   "latest_experiment_1450_content_sha256": "8252776aa58f2e193bb8e748dc19855c98b245e6297d52dc8b56c10228ffff11",
   "last_entry": {
-    "trade_date": "20261201",
+    "trade_date": "20261202",
     "confirmed_models": 0,
     "api_calls_used": 0,
     "error": null
