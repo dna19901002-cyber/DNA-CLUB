@@ -2167,6 +2167,71 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261208",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "600570",
+          "name": "恒生电子",
+          "reference_price": 23.46,
+          "rank": 1,
+          "score": 85,
+          "reference_time": "20261208 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261208 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 24.75,
+            "down_limit": 20.25
+          }
+        },
+        {
+          "code": "001221",
+          "name": "悍高集团",
+          "reference_price": 38.03,
+          "rank": 2,
+          "score": 77,
+          "reference_time": "20261208 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261208 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 40.08,
+            "down_limit": 32.8
+          }
+        }
+      ],
+      "source_snapshot_sha256": "58438be209412e0c05393bae942576213ed36a4cc63e15daec7a46bd73e6ae70",
+      "snapshot_time": "2026-12-08T14:50:14.444826+08:00",
+      "recorded_at_cn": "2026-12-08T14:50:14.453028+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -11843,8 +11908,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 64,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 66,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 64,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
