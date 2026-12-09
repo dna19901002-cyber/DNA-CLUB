@@ -2,28 +2,685 @@
   "schema": "ashare-exit-review-v1",
   "strategy_version": "V1.2",
   "mode": "0950_EXIT_REVIEW",
-  "trade_date": "20261208",
-  "previous_trade_date": "20261207",
-  "retrieved_at_cn": "2026-12-08T09:50:05+08:00",
+  "trade_date": "20261209",
+  "previous_trade_date": "20261208",
+  "retrieved_at_cn": "2026-12-09T09:50:05+08:00",
   "run_context": "LIVE",
-  "decision": "NO_REVIEW_REQUIRED",
-  "selection_state": "NOT_APPLICABLE",
-  "selection_error": null,
+  "decision": "REVIEW_DATA_READY",
+  "selection_state": "MANUAL_CHECKPOINT_PENDING",
+  "selection_error": "INTENTIONAL_CONVERSATION_RECORD_MODE",
   "selected_code": null,
   "selection_trade_date": null,
   "reference_price": null,
   "tp_pct": null,
   "sl_pct": null,
   "forced_exit_time": null,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "600570",
+      "code": "600570",
+      "entry_reference": 23.46,
+      "open": 23.25,
+      "high_0930_0950": 23.6,
+      "low_0930_0950": 23.01,
+      "last_0950": 23.14,
+      "return_to_0950": -0.01364,
+      "max_return_to_0950": 0.005968,
+      "min_return_to_0950": -0.019182,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 23.25,
+          "high": 23.36,
+          "low": 23.01,
+          "close": 23.33,
+          "vol": 51113.0,
+          "amount": 118422900.0
+        },
+        {
+          "time": "0940",
+          "open": 23.31,
+          "high": 23.6,
+          "low": 23.31,
+          "close": 23.58,
+          "vol": 39192.0,
+          "amount": 92065500.0
+        },
+        {
+          "time": "0945",
+          "open": 23.51,
+          "high": 23.55,
+          "low": 23.33,
+          "close": 23.36,
+          "vol": 19254.0,
+          "amount": 45116900.0
+        },
+        {
+          "time": "0950",
+          "open": 23.36,
+          "high": 23.49,
+          "low": 23.07,
+          "close": 23.14,
+          "vol": 32092.0,
+          "amount": 74846600.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 23.36,
+        "low": 23.01
+      }
+    },
+    {
+      "symbol": "001221",
+      "code": "001221",
+      "entry_reference": 38.03,
+      "open": 38.04,
+      "high_0930_0950": 38.3,
+      "low_0930_0950": 37.3,
+      "last_0950": 37.54,
+      "return_to_0950": -0.012885,
+      "max_return_to_0950": 0.0071,
+      "min_return_to_0950": -0.019195,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 38.04,
+          "high": 38.3,
+          "low": 37.3,
+          "close": 37.43,
+          "vol": 4497.0,
+          "amount": 16985300.0
+        },
+        {
+          "time": "0940",
+          "open": 37.41,
+          "high": 37.83,
+          "low": 37.36,
+          "close": 37.62,
+          "vol": 1668.0,
+          "amount": 6257200.0
+        },
+        {
+          "time": "0945",
+          "open": 37.63,
+          "high": 37.73,
+          "low": 37.4,
+          "close": 37.56,
+          "vol": 1419.0,
+          "amount": 5328300.0
+        },
+        {
+          "time": "0950",
+          "open": 37.56,
+          "high": 37.6,
+          "low": 37.45,
+          "close": 37.54,
+          "vol": 776.0,
+          "amount": 2909000.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 38.3,
+        "low": 37.3
+      }
+    },
+    {
+      "symbol": "601083",
+      "code": "601083",
+      "entry_reference": 14.88,
+      "open": 15.0,
+      "high_0930_0950": 15.07,
+      "low_0930_0950": 14.57,
+      "last_0950": 14.6,
+      "return_to_0950": -0.018817,
+      "max_return_to_0950": 0.012769,
+      "min_return_to_0950": -0.020833,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 15.0,
+          "high": 15.07,
+          "low": 14.71,
+          "close": 14.76,
+          "vol": 13830.0,
+          "amount": 20647700.0
+        },
+        {
+          "time": "0940",
+          "open": 14.76,
+          "high": 14.83,
+          "low": 14.72,
+          "close": 14.72,
+          "vol": 6042.0,
+          "amount": 8923400.0
+        },
+        {
+          "time": "0945",
+          "open": 14.72,
+          "high": 14.72,
+          "low": 14.57,
+          "close": 14.62,
+          "vol": 6275.0,
+          "amount": 9178600.0
+        },
+        {
+          "time": "0950",
+          "open": 14.67,
+          "high": 14.67,
+          "low": 14.58,
+          "close": 14.6,
+          "vol": 5560.0,
+          "amount": 8126800.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 15.07,
+        "low": 14.71
+      }
+    },
+    {
+      "symbol": "002697",
+      "code": "002697",
+      "entry_reference": 4.82,
+      "open": 4.79,
+      "high_0930_0950": 4.83,
+      "low_0930_0950": 4.69,
+      "last_0950": 4.72,
+      "return_to_0950": -0.020747,
+      "max_return_to_0950": 0.002075,
+      "min_return_to_0950": -0.026971,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 4.79,
+          "high": 4.83,
+          "low": 4.72,
+          "close": 4.73,
+          "vol": 48122.0,
+          "amount": 22904800.0
+        },
+        {
+          "time": "0940",
+          "open": 4.72,
+          "high": 4.75,
+          "low": 4.72,
+          "close": 4.73,
+          "vol": 20647.0,
+          "amount": 9762800.0
+        },
+        {
+          "time": "0945",
+          "open": 4.72,
+          "high": 4.73,
+          "low": 4.7,
+          "close": 4.7,
+          "vol": 23169.0,
+          "amount": 10920800.0
+        },
+        {
+          "time": "0950",
+          "open": 4.69,
+          "high": 4.72,
+          "low": 4.69,
+          "close": 4.72,
+          "vol": 20305.0,
+          "amount": 9547400.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 4.83,
+        "low": 4.72
+      }
+    },
+    {
+      "symbol": "002557",
+      "code": "002557",
+      "entry_reference": 21.67,
+      "open": 21.66,
+      "high_0930_0950": 21.8,
+      "low_0930_0950": 21.47,
+      "last_0950": 21.78,
+      "return_to_0950": 0.005076,
+      "max_return_to_0950": 0.005999,
+      "min_return_to_0950": -0.009229,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": false,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 21.66,
+          "high": 21.79,
+          "low": 21.47,
+          "close": 21.51,
+          "vol": 12628.0,
+          "amount": 27344800.0
+        },
+        {
+          "time": "0940",
+          "open": 21.51,
+          "high": 21.74,
+          "low": 21.51,
+          "close": 21.69,
+          "vol": 5074.0,
+          "amount": 10986800.0
+        },
+        {
+          "time": "0945",
+          "open": 21.67,
+          "high": 21.67,
+          "low": 21.55,
+          "close": 21.59,
+          "vol": 4199.0,
+          "amount": 9072700.0
+        },
+        {
+          "time": "0950",
+          "open": 21.57,
+          "high": 21.8,
+          "low": 21.57,
+          "close": 21.78,
+          "vol": 3660.0,
+          "amount": 7941800.0
+        }
+      ],
+      "first_tp_sl_trigger": null
+    },
+    {
+      "symbol": "300234",
+      "code": "300234",
+      "entry_reference": 12.46,
+      "open": 12.5,
+      "high_0930_0950": 12.88,
+      "low_0930_0950": 11.8,
+      "last_0950": 11.93,
+      "return_to_0950": -0.042536,
+      "max_return_to_0950": 0.033708,
+      "min_return_to_0950": -0.05297,
+      "tp_3pct_touched": true,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 12.5,
+          "high": 12.88,
+          "low": 12.5,
+          "close": 12.56,
+          "vol": 43054.0,
+          "amount": 54470900.0
+        },
+        {
+          "time": "0940",
+          "open": 12.6,
+          "high": 12.65,
+          "low": 12.52,
+          "close": 12.52,
+          "vol": 15804.0,
+          "amount": 19872600.0
+        },
+        {
+          "time": "0945",
+          "open": 12.53,
+          "high": 12.55,
+          "low": 12.21,
+          "close": 12.3,
+          "vol": 18126.0,
+          "amount": 22459000.0
+        },
+        {
+          "time": "0950",
+          "open": 12.32,
+          "high": 12.35,
+          "low": 11.8,
+          "close": 11.93,
+          "vol": 20002.0,
+          "amount": 24293400.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "TP",
+        "high": 12.88,
+        "low": 12.5
+      }
+    },
+    {
+      "symbol": "300406",
+      "code": "300406",
+      "entry_reference": 13.21,
+      "open": 13.2,
+      "high_0930_0950": 13.23,
+      "low_0930_0950": 13.0,
+      "last_0950": 13.03,
+      "return_to_0950": -0.013626,
+      "max_return_to_0950": 0.001514,
+      "min_return_to_0950": -0.015897,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 13.2,
+          "high": 13.23,
+          "low": 13.06,
+          "close": 13.06,
+          "vol": 5283.0,
+          "amount": 6939800.0
+        },
+        {
+          "time": "0940",
+          "open": 13.07,
+          "high": 13.12,
+          "low": 13.06,
+          "close": 13.11,
+          "vol": 1646.0,
+          "amount": 2154400.0
+        },
+        {
+          "time": "0945",
+          "open": 13.11,
+          "high": 13.12,
+          "low": 13.0,
+          "close": 13.04,
+          "vol": 3450.0,
+          "amount": 4503200.0
+        },
+        {
+          "time": "0950",
+          "open": 13.04,
+          "high": 13.06,
+          "low": 13.0,
+          "close": 13.03,
+          "vol": 2916.0,
+          "amount": 3797600.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 13.23,
+        "low": 13.06
+      }
+    },
+    {
+      "symbol": "002870",
+      "code": "002870",
+      "entry_reference": 33.87,
+      "open": 33.69,
+      "high_0930_0950": 35.57,
+      "low_0930_0950": 33.51,
+      "last_0950": 35.01,
+      "return_to_0950": 0.033658,
+      "max_return_to_0950": 0.050192,
+      "min_return_to_0950": -0.010629,
+      "tp_3pct_touched": true,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 33.69,
+          "high": 35.53,
+          "low": 33.51,
+          "close": 34.8,
+          "vol": 7329.0,
+          "amount": 25468700.0
+        },
+        {
+          "time": "0940",
+          "open": 34.8,
+          "high": 35.2,
+          "low": 34.75,
+          "close": 35.2,
+          "vol": 3353.0,
+          "amount": 11737500.0
+        },
+        {
+          "time": "0945",
+          "open": 35.18,
+          "high": 35.57,
+          "low": 35.05,
+          "close": 35.2,
+          "vol": 2796.0,
+          "amount": 9894400.0
+        },
+        {
+          "time": "0950",
+          "open": 35.13,
+          "high": 35.24,
+          "low": 34.9,
+          "close": 35.01,
+          "vol": 1301.0,
+          "amount": 4563900.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "BOTH_SAME_BAR",
+        "high": 35.53,
+        "low": 33.51
+      }
+    },
+    {
+      "symbol": "600616",
+      "code": "600616",
+      "entry_reference": 3.9,
+      "open": 3.85,
+      "high_0930_0950": 3.99,
+      "low_0930_0950": 3.81,
+      "last_0950": 3.85,
+      "return_to_0950": -0.012821,
+      "max_return_to_0950": 0.023077,
+      "min_return_to_0950": -0.023077,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 3.85,
+          "high": 3.99,
+          "low": 3.85,
+          "close": 3.86,
+          "vol": 51710.0,
+          "amount": 20150700.0
+        },
+        {
+          "time": "0940",
+          "open": 3.85,
+          "high": 3.89,
+          "low": 3.85,
+          "close": 3.89,
+          "vol": 15049.0,
+          "amount": 5821400.0
+        },
+        {
+          "time": "0945",
+          "open": 3.88,
+          "high": 3.88,
+          "low": 3.82,
+          "close": 3.82,
+          "vol": 17021.0,
+          "amount": 6543900.0
+        },
+        {
+          "time": "0950",
+          "open": 3.83,
+          "high": 3.85,
+          "low": 3.81,
+          "close": 3.85,
+          "vol": 14064.0,
+          "amount": 5379700.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 3.99,
+        "low": 3.85
+      }
+    },
+    {
+      "symbol": "002847",
+      "code": "002847",
+      "entry_reference": 39.35,
+      "open": 39.34,
+      "high_0930_0950": 39.8,
+      "low_0930_0950": 38.6,
+      "last_0950": 38.82,
+      "return_to_0950": -0.013469,
+      "max_return_to_0950": 0.011436,
+      "min_return_to_0950": -0.01906,
+      "tp_3pct_touched": false,
+      "sl_minus_1pct_touched": true,
+      "observed_buckets": [
+        "0935",
+        "0940",
+        "0945",
+        "0950"
+      ],
+      "minute_source_latest_time": "20261209 09:50",
+      "minute_complete": true,
+      "minute_bars": [
+        {
+          "time": "0935",
+          "open": 39.34,
+          "high": 39.8,
+          "low": 38.87,
+          "close": 38.9,
+          "vol": 7220.0,
+          "amount": 28350300.0
+        },
+        {
+          "time": "0940",
+          "open": 38.91,
+          "high": 39.18,
+          "low": 38.9,
+          "close": 38.97,
+          "vol": 2595.0,
+          "amount": 10119400.0
+        },
+        {
+          "time": "0945",
+          "open": 38.96,
+          "high": 38.96,
+          "low": 38.61,
+          "close": 38.62,
+          "vol": 3911.0,
+          "amount": 15140800.0
+        },
+        {
+          "time": "0950",
+          "open": 38.62,
+          "high": 38.96,
+          "low": 38.6,
+          "close": 38.82,
+          "vol": 1344.0,
+          "amount": 5209900.0
+        }
+      ],
+      "first_tp_sl_trigger": {
+        "time": "0935",
+        "event": "SL",
+        "high": 39.8,
+        "low": 38.87
+      }
+    }
+  ],
   "data_quality": {
     "state": "COMPLETE",
     "minute_complete": true,
-    "provider_errors": []
+    "provider_errors": [],
+    "source_latest_time": "20261209 09:50"
   },
-  "api_calls_used": 0,
+  "api_calls_used": 1,
   "tushare_calls_used": 0,
   "automated_trading": false,
-  "generated_at_cn": "2026-12-08T09:50:05+08:00",
-  "reason": "PREVIOUS_1450_HAD_NO_CANDIDATES"
+  "generated_at_cn": "2026-12-09T09:50:05+08:00",
+  "reason": "OBJECTIVE_0950_DATA_ONLY"
 }
