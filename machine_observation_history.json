@@ -2300,6 +2300,74 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261210",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "600272",
+          "name": "开开实业",
+          "reference_price": 11.73,
+          "rank": 1,
+          "score": 70,
+          "reference_time": "20261210 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261210 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 12.4,
+            "down_limit": 10.14
+          }
+        },
+        {
+          "code": "002112",
+          "name": "三变科技",
+          "reference_price": 11.86,
+          "rank": 2,
+          "score": 66,
+          "reference_time": "20261210 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261210 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 12.53,
+            "down_limit": 10.25
+          }
+        }
+      ],
+      "source_snapshot_sha256": "133e18e5f51466b6444bb3d3e45aee6b9faece42d59f47f8bc297bf13bd80b16",
+      "snapshot_time": "2026-12-10T14:50:12.174612+08:00",
+      "recorded_at_cn": "2026-12-10T14:50:12.182745+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -12509,8 +12577,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 68,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 70,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 68,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
