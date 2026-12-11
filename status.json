@@ -1,9 +1,9 @@
 {
   "strategy_version": "V1.2",
-  "updated_at_cn": "2026-12-11T14:30:14+08:00",
+  "updated_at_cn": "2026-12-11T14:50:05+08:00",
   "service_status": "READY",
   "api_status": "OK",
-  "daily_api_calls_estimated": 4,
+  "daily_api_calls_estimated": 5,
   "api_counter_scope": "THIS_SERVER_ONLY",
   "daily_api_budget": 100,
   "last_1430_run": {
@@ -13,16 +13,16 @@
     "api_calls_used": 2
   },
   "last_1450_run": {
-    "at_cn": "2026-12-10T14:50:05+08:00",
-    "decision": "PASS",
-    "run_context": "LIVE",
-    "api_calls_used": 3
-  },
-  "last_success": {
-    "at_cn": "2026-12-11T14:30:05+08:00",
+    "at_cn": "2026-12-11T14:50:05+08:00",
     "decision": "NO_TRADE",
     "run_context": "LIVE",
-    "api_calls_used": 2
+    "api_calls_used": 1
+  },
+  "last_success": {
+    "at_cn": "2026-12-11T14:50:05+08:00",
+    "decision": "NO_TRADE",
+    "run_context": "LIVE",
+    "api_calls_used": 1
   },
   "latest_trade_date": "20261211",
   "next_1430_run": {
@@ -32,9 +32,9 @@
     "calendar_source": "TUSHARE_TRADE_CAL"
   },
   "next_1450_run": {
-    "timer_at_cn": "2026-12-11T14:50:05+08:00",
+    "timer_at_cn": "2026-12-14T14:50:05+08:00",
     "exchange_open": true,
-    "trade_date": "20261211",
+    "trade_date": "20261214",
     "calendar_source": "TUSHARE_TRADE_CAL"
   },
   "timers_enabled": true,
@@ -112,5 +112,5 @@
   "today_market_status": "OPEN",
   "calendar_date": "20261211",
   "calendar_source": "TUSHARE_TRADE_CAL",
-  "latest_1450_content_sha256": "9d6c5c69680d10020612acfc5897d654f0a1a910189d1493b264792594cf4c35"
+  "latest_1450_content_sha256": "d1d3ace4fb7e3f1148d528d4f1886d3bfe53fb6ffde18f42152e32012449f791"
 }
