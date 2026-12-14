@@ -50,7 +50,7 @@
   "selection_audit": {
     "schema": "ashare-experiment-selection-audit-v1",
     "strategy_version": "V1.2",
-    "checked_at_cn": "2026-12-14T14:54:00.373041+08:00",
+    "checked_at_cn": "2026-12-14T14:55:05.377114+08:00",
     "trade_date": "20261214",
     "groups": {
       "A": {
@@ -105,7 +105,7 @@
   "latest_experiment_trade_date": "20261214",
   "latest_experiment_1450_content_sha256": "cb5b39d276c9e15c1c4efa1cec88c8cc91cab9a3072d92dccfe5ed279fe16625",
   "last_entry": {
-    "trade_date": "20261211",
+    "trade_date": "20261214",
     "confirmed_models": 0,
     "api_calls_used": 0,
     "error": null
