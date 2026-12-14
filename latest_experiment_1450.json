@@ -1,13 +1,13 @@
 {
   "schema": "ashare-experiment-snapshot-v1",
   "strategy_version": "V1.2",
-  "trade_date": "20261211",
+  "trade_date": "20261214",
   "run_context": "LIVE_EXPERIMENT",
-  "retrieved_at_cn": "2026-12-11T14:50:06.345987+08:00",
-  "generated_at_cn": "2026-12-11T14:50:10.965244+08:00",
+  "retrieved_at_cn": "2026-12-14T14:50:06.948109+08:00",
+  "generated_at_cn": "2026-12-14T14:50:09.460044+08:00",
   "market_regime": "WITHIN_MINUS_1PCT_MA5",
   "market_gate_details": {
-    "shanghai_ma5_distance": -0.0004748748249908674,
+    "shanghai_ma5_distance": -0.0015488703118869962,
     "a_gate": {
       "ma5": false,
       "turnover": null,
@@ -32,7 +32,7 @@
   "groups": {
     "B": {
       "strategy_group": "B",
-      "trade_date": "20261211",
+      "trade_date": "20261214",
       "decision": "DATA_INSUFFICIENT",
       "candidate_codes": [],
       "candidates": [],
@@ -55,7 +55,7 @@
     },
     "C": {
       "strategy_group": "C",
-      "trade_date": "20261211",
+      "trade_date": "20261214",
       "decision": "DATA_INSUFFICIENT",
       "candidate_codes": [],
       "candidates": [],
@@ -75,7 +75,7 @@
     }
   },
   "automated_trading": false,
-  "source_a_1450_content_sha256": "d1d3ace4fb7e3f1148d528d4f1886d3bfe53fb6ffde18f42152e32012449f791",
+  "source_a_1450_content_sha256": "38064aa5650afb9cf4aeb43497eda5fb09a395a6a20324276c3555b12f2ce4c8",
   "api_calls_used": 1,
   "data_quality": {
     "state": "DEGRADED",
@@ -85,14 +85,14 @@
     "screening_source": "SHARED_B_C_FRESH_REQUEST_AFTER_A",
     "full_market_coverage": {
       "schema": "ashare-code-coverage-v1",
-      "trade_date": "20261211",
+      "trade_date": "20261214",
       "basis": "EXACT_LISTED_A_CODE_SET_ORIGINAL_B_SHARE_EXCLUSIONS",
       "stockbasic_rows": 5662,
       "stockbasic_unique_codes": 5662,
       "listed_a_codes_count": 5583,
       "listed_non_a_codes_count": 79,
-      "screening_rows": 5584,
-      "screening_unique_codes": 5584,
+      "screening_rows": 5583,
+      "screening_unique_codes": 5583,
       "covered_listed_a_codes_count": 5583,
       "listed_a_coverage_ratio": 1.0,
       "missing_listed_a_codes": [],
@@ -178,9 +178,7 @@
         "900947",
         "900948"
       ],
-      "extra_quote_codes_without_listed_basic": [
-        "920113"
-      ],
+      "extra_quote_codes_without_listed_basic": [],
       "duplicate_stockbasic_codes": [],
       "duplicate_screening_codes": [],
       "invalid_stockbasic_symbol_rows": [],
@@ -189,10 +187,10 @@
       "delisting_basic_codes": [],
       "delisting_quote_codes": [],
       "zero_turnover_quote_codes": [
-        "000972",
-        "002717",
+        "002305",
         "301611",
-        "603213"
+        "603213",
+        "688130"
       ],
       "missing_non_a_ignored_for_coverage": true,
       "missing_a_never_assumed_suspended": true,
@@ -204,12 +202,12 @@
     "request_summary": [
       {
         "interface": "screening",
-        "started": "2026-12-11T14:50:07+08:00",
-        "finished": "2026-12-11T14:50:10+08:00",
+        "started": "2026-12-14T14:50:07+08:00",
+        "finished": "2026-12-14T14:50:08+08:00",
         "http_status": 200,
-        "rows": 5584,
+        "rows": 5583,
         "error": null,
-        "duration_seconds": 3.08
+        "duration_seconds": 1.491
       }
     ]
   }
