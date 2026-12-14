@@ -2383,6 +2383,21 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261214",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [],
+      "source_snapshot_sha256": "cb5b39d276c9e15c1c4efa1cec88c8cc91cab9a3072d92dccfe5ed279fe16625",
+      "snapshot_time": "2026-12-14T14:50:09.460044+08:00",
+      "recorded_at_cn": "2026-12-14T14:50:09.464783+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
