@@ -129,7 +129,7 @@
     "modelled_fill_count": 0,
     "reliable_trade_count": 0
   },
-  "latest_machine_observation_content_sha256": "e2db512177eb1c6e89170c923ac7657985994bcb215365bc027b147efe3d4272",
+  "latest_machine_observation_content_sha256": "d048e949725502df95934634fff82315cf70ba416f4119c29580d3d3e19d8416",
   "repair_offline_tests_passed": 155,
   "selection_workflow": {
     "mode": "CONVERSATION_MANUAL_CHECKPOINT",

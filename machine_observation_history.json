@@ -12889,6 +12889,23 @@
       "actual_fill": false,
       "reliable_trade_count": 0,
       "automated_trading": false
+    },
+    {
+      "schema": "ashare-machine-observation-v1",
+      "strategy_version": "V1.2",
+      "method_version": 2,
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "trade_date": "20261214",
+      "observation_trade_date": "20261215",
+      "source_snapshot_sha256": "cb5b39d276c9e15c1c4efa1cec88c8cc91cab9a3072d92dccfe5ed279fe16625",
+      "proposal_ledger_sha256": "a0d3cb445170102595664d56f72bb9fea0904a92b21d7b07855f0fd3328180c1",
+      "raw_minute_sha256": null,
+      "retrieved_at_cn": "2026-12-15T09:55:05.428891+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "observations": [],
+      "actual_fill": false,
+      "reliable_trade_count": 0,
+      "automated_trading": false
     }
   ],
   "summary": {
