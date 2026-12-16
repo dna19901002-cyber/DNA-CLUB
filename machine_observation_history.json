@@ -2465,6 +2465,72 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261216",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "300654",
+          "name": "世纪天鸿",
+          "reference_price": 9.42,
+          "rank": 1,
+          "score": 77,
+          "reference_time": "20261216 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261216 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 10.9,
+            "down_limit": 7.26
+          }
+        },
+        {
+          "code": "300058",
+          "name": "蓝色光标",
+          "reference_price": 12.41,
+          "rank": 2,
+          "score": 74,
+          "reference_time": "20261216 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261216 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 14.35,
+            "down_limit": 9.57
+          }
+        }
+      ],
+      "source_snapshot_sha256": "3f55b0fb4cbe591f60fc9a9c80ef3fbd8ccdcca80da0f1061ea8e468d61bde8b",
+      "snapshot_time": "2026-12-16T14:50:11.451244+08:00",
+      "recorded_at_cn": "2026-12-16T14:50:11.457726+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -13243,8 +13309,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 72,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 74,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 72,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
