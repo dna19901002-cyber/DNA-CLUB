@@ -13306,12 +13306,279 @@
       "actual_fill": false,
       "reliable_trade_count": 0,
       "automated_trading": false
+    },
+    {
+      "schema": "ashare-machine-observation-v1",
+      "strategy_version": "V1.2",
+      "method_version": 2,
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "trade_date": "20261216",
+      "observation_trade_date": "20261217",
+      "source_snapshot_sha256": "3f55b0fb4cbe591f60fc9a9c80ef3fbd8ccdcca80da0f1061ea8e468d61bde8b",
+      "proposal_ledger_sha256": "1879e95e7a2f19dcba0d1cdb6d39be8e522779570350afb57f861698bc986a24",
+      "raw_minute_sha256": "90562491f62925b4b85d83c4c9ff2d9b6a1d137c65a28de5237c06742af51b05",
+      "retrieved_at_cn": "2026-12-17T09:55:05.718681+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "observations": [
+        {
+          "code": "300654",
+          "name": "世纪天鸿",
+          "reference_price": 9.42,
+          "rank": 1,
+          "score": 77,
+          "reference_time": "20261216 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261216 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 10.9,
+            "down_limit": 7.26
+          },
+          "classification": "MACHINE_PROPOSAL_OBSERVATION",
+          "observation_trade_date": "20261217",
+          "state": "OBSERVATION_COMPLETE",
+          "minute_complete": true,
+          "actual_fill": false,
+          "gpt_confirmed": false,
+          "reliable_trade": false,
+          "gross_return": null,
+          "estimated_net_return": null,
+          "tp_pct": 0.03,
+          "sl_pct": -0.01,
+          "reason": null,
+          "minute_bars": [
+            {
+              "open": 9.34,
+              "high": 9.6,
+              "low": 9.34,
+              "close": 9.56,
+              "vol": 18311.0,
+              "amount": 17392700.0,
+              "time": "0935"
+            },
+            {
+              "open": 9.56,
+              "high": 9.57,
+              "low": 9.48,
+              "close": 9.55,
+              "vol": 9321.0,
+              "amount": 8876100.0,
+              "time": "0940"
+            },
+            {
+              "open": 9.53,
+              "high": 9.6,
+              "low": 9.53,
+              "close": 9.56,
+              "vol": 8242.0,
+              "amount": 7888800.0,
+              "time": "0945"
+            },
+            {
+              "open": 9.56,
+              "high": 9.58,
+              "low": 9.44,
+              "close": 9.44,
+              "vol": 5184.0,
+              "amount": 4937100.0,
+              "time": "0950"
+            },
+            {
+              "open": 9.44,
+              "high": 9.49,
+              "low": 9.43,
+              "close": 9.49,
+              "vol": 5709.0,
+              "amount": 5394700.0,
+              "time": "0955"
+            }
+          ],
+          "open": 9.34,
+          "open_change": -0.00849256900212314,
+          "high_0930_0955": 9.6,
+          "low_0930_0955": 9.34,
+          "maximum_change": 0.019108280254777066,
+          "minimum_change": -0.00849256900212314,
+          "high_time_intervals": [
+            {
+              "start": "09:30",
+              "end": "09:35"
+            },
+            {
+              "start": "09:40",
+              "end": "09:45"
+            }
+          ],
+          "low_time_intervals": [
+            {
+              "start": "09:30",
+              "end": "09:35"
+            }
+          ],
+          "last_0950": 9.44,
+          "change_0950": 0.002123142250530785,
+          "last_0955": 9.49,
+          "observation_return_0955": 0.007430997876857859,
+          "hypothetical_tp_touched": false,
+          "hypothetical_sl_touched": false,
+          "hypothetical_first_trigger_order": "NEITHER_TOUCHED",
+          "ambiguous_bar_intervals": [],
+          "first_tp_interval": null,
+          "first_sl_interval": null,
+          "minute_source_latest_time": "20261217 0955",
+          "resolution": "5m",
+          "execution_limitations": [
+            "REFERENCE_PRICE_NOT_ENTRY",
+            "NO_EXECUTED_EXIT",
+            "EXTREMA_TIME_IS_5M_INTERVAL_NOT_TICK",
+            "QUEUE_AND_LIMIT_FILL_NOT_PROVEN"
+          ],
+          "flat_price_bars": []
+        },
+        {
+          "code": "300058",
+          "name": "蓝色光标",
+          "reference_price": 12.41,
+          "rank": 2,
+          "score": 74,
+          "reference_time": "20261216 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261216 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 14.35,
+            "down_limit": 9.57
+          },
+          "classification": "MACHINE_PROPOSAL_OBSERVATION",
+          "observation_trade_date": "20261217",
+          "state": "OBSERVATION_COMPLETE",
+          "minute_complete": true,
+          "actual_fill": false,
+          "gpt_confirmed": false,
+          "reliable_trade": false,
+          "gross_return": null,
+          "estimated_net_return": null,
+          "tp_pct": 0.03,
+          "sl_pct": -0.01,
+          "reason": null,
+          "minute_bars": [
+            {
+              "open": 12.3,
+              "high": 12.39,
+              "low": 12.22,
+              "close": 12.36,
+              "vol": 242875.0,
+              "amount": 298718300.0,
+              "time": "0935"
+            },
+            {
+              "open": 12.36,
+              "high": 12.36,
+              "low": 12.28,
+              "close": 12.32,
+              "vol": 93961.0,
+              "amount": 115785000.0,
+              "time": "0940"
+            },
+            {
+              "open": 12.33,
+              "high": 12.48,
+              "low": 12.3,
+              "close": 12.43,
+              "vol": 103116.0,
+              "amount": 127450600.0,
+              "time": "0945"
+            },
+            {
+              "open": 12.42,
+              "high": 12.42,
+              "low": 12.27,
+              "close": 12.27,
+              "vol": 81894.0,
+              "amount": 101073300.0,
+              "time": "0950"
+            },
+            {
+              "open": 12.28,
+              "high": 12.34,
+              "low": 12.28,
+              "close": 12.33,
+              "vol": 56902.0,
+              "amount": 70056600.0,
+              "time": "0955"
+            }
+          ],
+          "open": 12.3,
+          "open_change": -0.008863819500402825,
+          "high_0930_0955": 12.48,
+          "low_0930_0955": 12.22,
+          "maximum_change": 0.005640612409347323,
+          "minimum_change": -0.015310233682514052,
+          "high_time_intervals": [
+            {
+              "start": "09:40",
+              "end": "09:45"
+            }
+          ],
+          "low_time_intervals": [
+            {
+              "start": "09:30",
+              "end": "09:35"
+            }
+          ],
+          "last_0950": 12.27,
+          "change_0950": -0.011281224818694646,
+          "last_0955": 12.33,
+          "observation_return_0955": -0.006446414182111226,
+          "hypothetical_tp_touched": false,
+          "hypothetical_sl_touched": true,
+          "hypothetical_first_trigger_order": "SL_ONLY",
+          "ambiguous_bar_intervals": [],
+          "first_tp_interval": null,
+          "first_sl_interval": {
+            "start": "09:30",
+            "end": "09:35"
+          },
+          "minute_source_latest_time": "20261217 0955",
+          "resolution": "5m",
+          "execution_limitations": [
+            "REFERENCE_PRICE_NOT_ENTRY",
+            "NO_EXECUTED_EXIT",
+            "EXTREMA_TIME_IS_5M_INTERVAL_NOT_TICK",
+            "QUEUE_AND_LIMIT_FILL_NOT_PROVEN"
+          ],
+          "flat_price_bars": []
+        }
+      ],
+      "actual_fill": false,
+      "reliable_trade_count": 0,
+      "automated_trading": false
     }
   ],
   "summary": {
     "machine_proposal_count": 74,
-    "unobserved_proposal_count": 2,
-    "complete_observation_count": 72,
+    "unobserved_proposal_count": 0,
+    "complete_observation_count": 74,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
     "modelled_fill_count": 0,
@@ -22597,6 +22864,261 @@
       "trade_date": "20261215",
       "run_context": "LIVE_EXPERIMENT",
       "method_version": 2
+    },
+    {
+      "code": "300654",
+      "name": "世纪天鸿",
+      "reference_price": 9.42,
+      "rank": 1,
+      "score": 77,
+      "reference_time": "20261216 14:50",
+      "data_quality": {
+        "confidence": "MEDIUM",
+        "missing_fields": [
+          "theme_names_kpl",
+          "hot_ths_normal_rank",
+          "hot_xq_resou_rank",
+          "hot_tdx_resou_rank",
+          "historical_pattern_window_lt_20"
+        ],
+        "vwap_conflict": false,
+        "unit_validation": "PASS",
+        "source_latest_time": "20261216 1450"
+      },
+      "execution_constraints": {
+        "up_limit": 10.9,
+        "down_limit": 7.26
+      },
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "observation_trade_date": "20261217",
+      "state": "OBSERVATION_COMPLETE",
+      "minute_complete": true,
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "reliable_trade": false,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "tp_pct": 0.03,
+      "sl_pct": -0.01,
+      "reason": null,
+      "minute_bars": [
+        {
+          "open": 9.34,
+          "high": 9.6,
+          "low": 9.34,
+          "close": 9.56,
+          "vol": 18311.0,
+          "amount": 17392700.0,
+          "time": "0935"
+        },
+        {
+          "open": 9.56,
+          "high": 9.57,
+          "low": 9.48,
+          "close": 9.55,
+          "vol": 9321.0,
+          "amount": 8876100.0,
+          "time": "0940"
+        },
+        {
+          "open": 9.53,
+          "high": 9.6,
+          "low": 9.53,
+          "close": 9.56,
+          "vol": 8242.0,
+          "amount": 7888800.0,
+          "time": "0945"
+        },
+        {
+          "open": 9.56,
+          "high": 9.58,
+          "low": 9.44,
+          "close": 9.44,
+          "vol": 5184.0,
+          "amount": 4937100.0,
+          "time": "0950"
+        },
+        {
+          "open": 9.44,
+          "high": 9.49,
+          "low": 9.43,
+          "close": 9.49,
+          "vol": 5709.0,
+          "amount": 5394700.0,
+          "time": "0955"
+        }
+      ],
+      "open": 9.34,
+      "open_change": -0.00849256900212314,
+      "high_0930_0955": 9.6,
+      "low_0930_0955": 9.34,
+      "maximum_change": 0.019108280254777066,
+      "minimum_change": -0.00849256900212314,
+      "high_time_intervals": [
+        {
+          "start": "09:30",
+          "end": "09:35"
+        },
+        {
+          "start": "09:40",
+          "end": "09:45"
+        }
+      ],
+      "low_time_intervals": [
+        {
+          "start": "09:30",
+          "end": "09:35"
+        }
+      ],
+      "last_0950": 9.44,
+      "change_0950": 0.002123142250530785,
+      "last_0955": 9.49,
+      "observation_return_0955": 0.007430997876857859,
+      "hypothetical_tp_touched": false,
+      "hypothetical_sl_touched": false,
+      "hypothetical_first_trigger_order": "NEITHER_TOUCHED",
+      "ambiguous_bar_intervals": [],
+      "first_tp_interval": null,
+      "first_sl_interval": null,
+      "minute_source_latest_time": "20261217 0955",
+      "resolution": "5m",
+      "execution_limitations": [
+        "REFERENCE_PRICE_NOT_ENTRY",
+        "NO_EXECUTED_EXIT",
+        "EXTREMA_TIME_IS_5M_INTERVAL_NOT_TICK",
+        "QUEUE_AND_LIMIT_FILL_NOT_PROVEN"
+      ],
+      "flat_price_bars": [],
+      "trade_date": "20261216",
+      "run_context": "LIVE_EXPERIMENT",
+      "method_version": 2
+    },
+    {
+      "code": "300058",
+      "name": "蓝色光标",
+      "reference_price": 12.41,
+      "rank": 2,
+      "score": 74,
+      "reference_time": "20261216 14:50",
+      "data_quality": {
+        "confidence": "MEDIUM",
+        "missing_fields": [
+          "theme_names_kpl",
+          "hot_dfcf_biaos_rank",
+          "hot_xq_resou_rank",
+          "hot_tdx_resou_rank",
+          "historical_pattern_window_lt_20"
+        ],
+        "vwap_conflict": false,
+        "unit_validation": "PASS",
+        "source_latest_time": "20261216 1450"
+      },
+      "execution_constraints": {
+        "up_limit": 14.35,
+        "down_limit": 9.57
+      },
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "observation_trade_date": "20261217",
+      "state": "OBSERVATION_COMPLETE",
+      "minute_complete": true,
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "reliable_trade": false,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "tp_pct": 0.03,
+      "sl_pct": -0.01,
+      "reason": null,
+      "minute_bars": [
+        {
+          "open": 12.3,
+          "high": 12.39,
+          "low": 12.22,
+          "close": 12.36,
+          "vol": 242875.0,
+          "amount": 298718300.0,
+          "time": "0935"
+        },
+        {
+          "open": 12.36,
+          "high": 12.36,
+          "low": 12.28,
+          "close": 12.32,
+          "vol": 93961.0,
+          "amount": 115785000.0,
+          "time": "0940"
+        },
+        {
+          "open": 12.33,
+          "high": 12.48,
+          "low": 12.3,
+          "close": 12.43,
+          "vol": 103116.0,
+          "amount": 127450600.0,
+          "time": "0945"
+        },
+        {
+          "open": 12.42,
+          "high": 12.42,
+          "low": 12.27,
+          "close": 12.27,
+          "vol": 81894.0,
+          "amount": 101073300.0,
+          "time": "0950"
+        },
+        {
+          "open": 12.28,
+          "high": 12.34,
+          "low": 12.28,
+          "close": 12.33,
+          "vol": 56902.0,
+          "amount": 70056600.0,
+          "time": "0955"
+        }
+      ],
+      "open": 12.3,
+      "open_change": -0.008863819500402825,
+      "high_0930_0955": 12.48,
+      "low_0930_0955": 12.22,
+      "maximum_change": 0.005640612409347323,
+      "minimum_change": -0.015310233682514052,
+      "high_time_intervals": [
+        {
+          "start": "09:40",
+          "end": "09:45"
+        }
+      ],
+      "low_time_intervals": [
+        {
+          "start": "09:30",
+          "end": "09:35"
+        }
+      ],
+      "last_0950": 12.27,
+      "change_0950": -0.011281224818694646,
+      "last_0955": 12.33,
+      "observation_return_0955": -0.006446414182111226,
+      "hypothetical_tp_touched": false,
+      "hypothetical_sl_touched": true,
+      "hypothetical_first_trigger_order": "SL_ONLY",
+      "ambiguous_bar_intervals": [],
+      "first_tp_interval": null,
+      "first_sl_interval": {
+        "start": "09:30",
+        "end": "09:35"
+      },
+      "minute_source_latest_time": "20261217 0955",
+      "resolution": "5m",
+      "execution_limitations": [
+        "REFERENCE_PRICE_NOT_ENTRY",
+        "NO_EXECUTED_EXIT",
+        "EXTREMA_TIME_IS_5M_INTERVAL_NOT_TICK",
+        "QUEUE_AND_LIMIT_FILL_NOT_PROVEN"
+      ],
+      "flat_price_bars": [],
+      "trade_date": "20261216",
+      "run_context": "LIVE_EXPERIMENT",
+      "method_version": 2
     }
   ],
   "raw_sources": [
@@ -23073,6 +23595,15 @@
       "trade_date": "20261215",
       "artifact_name": "exit_20261216_0955_raw.json",
       "sha256": "fb4f790a8ed3bbae234952fd4033c05716f86eebf80b90cdf2a000504c0d595e",
+      "provider": "MEOZ",
+      "volume_unit": "lots_100_shares",
+      "amount_unit": "CNY",
+      "interval": "5m"
+    },
+    {
+      "trade_date": "20261216",
+      "artifact_name": "exit_20261217_0955_raw.json",
+      "sha256": "90562491f62925b4b85d83c4c9ff2d9b6a1d137c65a28de5237c06742af51b05",
       "provider": "MEOZ",
       "volume_unit": "lots_100_shares",
       "amount_unit": "CNY",
