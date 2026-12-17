@@ -2531,6 +2531,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261217",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "300602",
+          "name": "飞荣达",
+          "reference_price": 30.66,
+          "rank": 1,
+          "score": 75,
+          "reference_time": "20261217 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261217 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 35.09,
+            "down_limit": 23.39
+          }
+        },
+        {
+          "code": "300643",
+          "name": "万通智控",
+          "reference_price": 16.6,
+          "rank": 2,
+          "score": 68,
+          "reference_time": "20261217 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261217 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 19.33,
+            "down_limit": 12.89
+          }
+        }
+      ],
+      "source_snapshot_sha256": "d9b06c26f0e199a2f58db4533ec12261ec55f01a30695b195d7023f3e98b4bb7",
+      "snapshot_time": "2026-12-17T14:50:10.757392+08:00",
+      "recorded_at_cn": "2026-12-17T14:50:10.766098+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -13576,8 +13643,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 74,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 76,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 74,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
