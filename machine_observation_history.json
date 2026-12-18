@@ -2598,6 +2598,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261218",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "601606",
+          "name": "长城军工",
+          "reference_price": 29.47,
+          "rank": 1,
+          "score": 69,
+          "reference_time": "20261218 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261218 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 31.67,
+            "down_limit": 25.91
+          }
+        },
+        {
+          "code": "000567",
+          "name": "海德股份",
+          "reference_price": 4.22,
+          "rank": 2,
+          "score": 65,
+          "reference_time": "20261218 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261218 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 4.43,
+            "down_limit": 3.63
+          }
+        }
+      ],
+      "source_snapshot_sha256": "b89ac7ddda7fac9fd3c5432879b28d5ccfc463b6e5e9efa609e22d4057aef896",
+      "snapshot_time": "2026-12-18T14:50:12.531891+08:00",
+      "recorded_at_cn": "2026-12-18T14:50:12.540380+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -13910,8 +13977,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 76,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 78,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 76,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
