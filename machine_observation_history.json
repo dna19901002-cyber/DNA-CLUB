@@ -2665,6 +2665,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261221",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "002361",
+          "name": "神剑股份",
+          "reference_price": 7.87,
+          "rank": 1,
+          "score": 72,
+          "reference_time": "20261221 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261221 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 8.46,
+            "down_limit": 6.92
+          }
+        },
+        {
+          "code": "300792",
+          "name": "壹网壹创",
+          "reference_price": 21.3,
+          "rank": 2,
+          "score": 71,
+          "reference_time": "20261221 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261221 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 24.35,
+            "down_limit": 16.23
+          }
+        }
+      ],
+      "source_snapshot_sha256": "6d9447da61358274a9d37a0480bc2b9a9407b43379e9d72a34d98a94aa197466",
+      "snapshot_time": "2026-12-21T14:50:12.277271+08:00",
+      "recorded_at_cn": "2026-12-21T14:50:12.289380+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -14244,8 +14311,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 78,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 80,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 78,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
