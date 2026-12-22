@@ -2732,6 +2732,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261222",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "600895",
+          "name": "张江高科",
+          "reference_price": 28.5,
+          "rank": 1,
+          "score": 80,
+          "reference_time": "20261222 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261222 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 30.71,
+            "down_limit": 25.13
+          }
+        },
+        {
+          "code": "000799",
+          "name": "酒鬼酒",
+          "reference_price": 34.08,
+          "rank": 2,
+          "score": 72,
+          "reference_time": "20261222 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261222 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 36.5,
+            "down_limit": 29.86
+          }
+        }
+      ],
+      "source_snapshot_sha256": "23bc1821a09f76cc8e1d2d1d4740f31308a1c811af64f75ef278ae7af831cae9",
+      "snapshot_time": "2026-12-22T14:50:11.720907+08:00",
+      "recorded_at_cn": "2026-12-22T14:50:11.731707+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -14578,8 +14645,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 80,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 82,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 80,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
