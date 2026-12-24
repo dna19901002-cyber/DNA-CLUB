@@ -2867,6 +2867,74 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261224",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "300573",
+          "name": "兴齐眼药",
+          "reference_price": 37.07,
+          "rank": 1,
+          "score": 72,
+          "reference_time": "20261224 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261224 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 43.55,
+            "down_limit": 29.03
+          }
+        },
+        {
+          "code": "301622",
+          "name": "英思特",
+          "reference_price": 30.09,
+          "rank": 2,
+          "score": 68,
+          "reference_time": "20261224 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261224 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 34.64,
+            "down_limit": 23.1
+          }
+        }
+      ],
+      "source_snapshot_sha256": "45b797709d468bf410b7d11e801f139c157f8913f4bff3d81e3d862c5f60a03d",
+      "snapshot_time": "2026-12-24T14:50:10.665374+08:00",
+      "recorded_at_cn": "2026-12-24T14:50:10.677193+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -15256,8 +15324,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 84,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 86,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 84,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
