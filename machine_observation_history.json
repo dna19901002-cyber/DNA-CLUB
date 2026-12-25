@@ -2935,6 +2935,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261225",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "000088",
+          "name": "盐 田 港",
+          "reference_price": 5.22,
+          "rank": 1,
+          "score": 72,
+          "reference_time": "20261225 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261225 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 5.48,
+            "down_limit": 4.48
+          }
+        },
+        {
+          "code": "600446",
+          "name": "金证股份",
+          "reference_price": 10.52,
+          "rank": 2,
+          "score": 71,
+          "reference_time": "20261225 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261225 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 11.33,
+            "down_limit": 9.27
+          }
+        }
+      ],
+      "source_snapshot_sha256": "d53556b6900ee880d2594f138b095d75445086d498d4cb51d49be06a68b79eaf",
+      "snapshot_time": "2026-12-25T14:50:10.997734+08:00",
+      "recorded_at_cn": "2026-12-25T14:50:11.010726+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -15589,8 +15656,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 86,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 88,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 86,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
