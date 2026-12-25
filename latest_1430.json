@@ -2,9 +2,9 @@
   "strategy_version": "V1.2",
   "mode": "1430",
   "decision": "NO_TRADE",
-  "retrieved_at_cn": "2026-12-24T14:30:05+08:00",
+  "retrieved_at_cn": "2026-12-25T14:30:05+08:00",
   "provider": "MeoZ",
-  "trade_date": "20261224",
+  "trade_date": "20261225",
   "run_context": "LIVE",
   "reason": "CORE_INDEX_GATE_FAILED",
   "market": {
@@ -12,26 +12,26 @@
       {
         "symbol": "000001.SH",
         "name": "上证指数",
-        "price": 3581.042,
-        "pct_chg": 0.0675,
-        "ma5_live": 3601.3455,
-        "source_time": "2026-12-24T14:30:15+08:00"
+        "price": 3571.521,
+        "pct_chg": -0.3405,
+        "ma5_live": 3592.23812,
+        "source_time": "2026-12-25T14:30:06+08:00"
       },
       {
         "symbol": "399001.SZ",
         "name": "深证成指",
-        "price": 10485.533,
-        "pct_chg": 0.4623,
-        "ma5_live": 10619.95432,
-        "source_time": "2026-12-24T14:30:12+08:00"
+        "price": 10353.377,
+        "pct_chg": -1.1899,
+        "ma5_live": 10544.62484,
+        "source_time": "2026-12-25T14:30:03+08:00"
       },
       {
         "symbol": "399006.SZ",
         "name": "创业板指",
-        "price": 2238.743,
-        "pct_chg": 0.5126,
-        "ma5_live": 2290.92396,
-        "source_time": "2026-12-24T14:30:12+08:00"
+        "price": 2203.459,
+        "pct_chg": -1.5453,
+        "ma5_live": 2263.79796,
+        "source_time": "2026-12-25T14:30:03+08:00"
       }
     ]
   },
@@ -43,20 +43,20 @@
   },
   "gate_details": {
     "ma5": {
-      "actual": 3581.042,
-      "threshold": 3601.3455,
+      "actual": 3571.521,
+      "threshold": 3592.23812,
       "operator": ">",
-      "source_time": "2026-12-24T14:30:15+08:00"
+      "source_time": "2026-12-25T14:30:06+08:00"
     },
     "major_index_drop": {
       "actual": {
-        "000001.SH": 0.0675,
-        "399001.SZ": 0.4623,
-        "399006.SZ": 0.5126
+        "000001.SH": -0.3405,
+        "399001.SZ": -1.1899,
+        "399006.SZ": -1.5453
       },
       "threshold": -2,
       "operator": ">",
-      "source_time": "2026-12-24T14:30:12+08:00"
+      "source_time": "2026-12-25T14:30:03+08:00"
     }
   },
   "filter_stats": {
@@ -72,10 +72,10 @@
   "candidates": [],
   "data_quality": {
     "provider": "MeoZ",
-    "request_started": "2026-12-24T14:30:05+08:00",
-    "request_finished": "2026-12-24T14:30:17+08:00",
-    "source_latest_time": "2026-12-24T14:30:12+08:00",
-    "freshness_seconds": 5,
+    "request_started": "2026-12-25T14:30:05+08:00",
+    "request_finished": "2026-12-25T14:30:08+08:00",
+    "source_latest_time": "2026-12-25T14:30:03+08:00",
+    "freshness_seconds": 6,
     "missing_fields": [],
     "provider_errors": [],
     "unit_validation": {
@@ -98,21 +98,21 @@
     "request_summary": [
       {
         "interface": "stockbasic",
-        "started": "2026-12-24T14:30:05+08:00",
-        "finished": "2026-12-24T14:30:11+08:00",
+        "started": "2026-12-25T14:30:05+08:00",
+        "finished": "2026-12-25T14:30:05+08:00",
         "http_status": 200,
         "rows": 5663,
         "error": null,
-        "duration_seconds": 6.147
+        "duration_seconds": 0.528
       },
       {
         "interface": "indexdaily",
-        "started": "2026-12-24T14:30:16+08:00",
-        "finished": "2026-12-24T14:30:17+08:00",
+        "started": "2026-12-25T14:30:08+08:00",
+        "finished": "2026-12-25T14:30:08+08:00",
         "http_status": 200,
         "rows": 15,
         "error": null,
-        "duration_seconds": 0.226
+        "duration_seconds": 0.037
       }
     ],
     "issues": {
@@ -127,6 +127,6 @@
   "automated_trading": false,
   "calendar_source": "TUSHARE_TRADE_CAL",
   "tushare_calls_used": 1,
-  "generated_at_cn": "2026-12-24T14:30:17+08:00",
+  "generated_at_cn": "2026-12-25T14:30:08+08:00",
   "generated_at_cn_source": "PROGRAM_COMPLETION_CLOCK"
 }
