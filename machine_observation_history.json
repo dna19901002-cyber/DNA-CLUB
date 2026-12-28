@@ -3002,6 +3002,73 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261228",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "688239",
+          "name": "航宇科技",
+          "reference_price": 38.2,
+          "rank": 1,
+          "score": 71,
+          "reference_time": "20261228 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261228 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 44.47,
+            "down_limit": 29.65
+          }
+        },
+        {
+          "code": "601949",
+          "name": "中国出版",
+          "reference_price": 4.8,
+          "rank": 2,
+          "score": 68,
+          "reference_time": "20261228 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261228 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 5.16,
+            "down_limit": 4.22
+          }
+        }
+      ],
+      "source_snapshot_sha256": "ba99d608eebbd56bc8fb603155975638136b1cb780e372af930ca4b80f8d9feb",
+      "snapshot_time": "2026-12-28T14:50:12.421386+08:00",
+      "recorded_at_cn": "2026-12-28T14:50:12.433626+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "WITHIN_MINUS_1PCT_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -15923,8 +15990,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 88,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 90,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 88,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
