@@ -3,8 +3,8 @@
   "schema": "ashare-experiment-status-v1",
   "automated_trading": false,
   "daily_total_meoz_budget": 100,
-  "morning_research_total_cap_including_A": 88,
-  "afternoon_A_worst_case_reserved": 12,
+  "morning_research_total_cap_including_A": 90,
+  "afternoon_A_worst_case_reserved": 10,
   "cost_assumptions": {
     "label": "EXPLICIT_RESEARCH_ASSUMPTIONS_NOT_BROKER_BILL",
     "notional_cny": 100000,
@@ -102,8 +102,8 @@
   },
   "last_verified_at_cn": "2026-10-20T06:37:13.439418+08:00",
   "offline_tests_passed": 135,
-  "latest_experiment_trade_date": "20261225",
-  "latest_experiment_1450_content_sha256": "d53556b6900ee880d2594f138b095d75445086d498d4cb51d49be06a68b79eaf",
+  "latest_experiment_trade_date": "20261228",
+  "latest_experiment_1450_content_sha256": "ba99d608eebbd56bc8fb603155975638136b1cb780e372af930ca4b80f8d9feb",
   "last_entry": {
     "trade_date": "20261225",
     "confirmed_models": 0,
@@ -121,15 +121,15 @@
     "no_strategy_change": true
   },
   "machine_observation_summary": {
-    "machine_proposal_count": 88,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 90,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 88,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
     "modelled_fill_count": 0,
     "reliable_trade_count": 0
   },
-  "latest_machine_observation_content_sha256": "198e2b8dd5f8ff1d16607cc556838a90de701a1029e52e4f697d621673f2036c",
+  "latest_machine_observation_content_sha256": "8f1e3171de2f32af5bea38f7553e92e0410e3c960fc215d7b473dbd4a6577e6b",
   "repair_offline_tests_passed": 155,
   "selection_workflow": {
     "mode": "CONVERSATION_MANUAL_CHECKPOINT",
