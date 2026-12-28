@@ -122,14 +122,14 @@
   },
   "machine_observation_summary": {
     "machine_proposal_count": 88,
-    "unobserved_proposal_count": 2,
-    "complete_observation_count": 86,
+    "unobserved_proposal_count": 0,
+    "complete_observation_count": 88,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
     "modelled_fill_count": 0,
     "reliable_trade_count": 0
   },
-  "latest_machine_observation_content_sha256": "57a4f66e4a4b933f68d582947bab469ddbf4b9e03e0cb0cabb298d6d807491a8",
+  "latest_machine_observation_content_sha256": "198e2b8dd5f8ff1d16607cc556838a90de701a1029e52e4f697d621673f2036c",
   "repair_offline_tests_passed": 155,
   "selection_workflow": {
     "mode": "CONVERSATION_MANUAL_CHECKPOINT",
