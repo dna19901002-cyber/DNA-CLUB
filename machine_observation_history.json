@@ -3137,6 +3137,72 @@
       "actual_fill": false,
       "gpt_confirmed": false,
       "timing_note": "Locked with original 14:50 snapshot"
+    },
+    {
+      "schema": "ashare-machine-proposals-v1",
+      "strategy_version": "V1.2",
+      "trade_date": "20261230",
+      "classification": "MACHINE_PROPOSAL_OBSERVATION",
+      "proposals": [
+        {
+          "code": "600206",
+          "name": "有研新材",
+          "reference_price": 37.88,
+          "rank": 1,
+          "score": 77,
+          "reference_time": "20261230 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_dfcf_biaos_rank",
+              "hot_xq_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261230 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 40.28,
+            "down_limit": 32.96
+          }
+        },
+        {
+          "code": "300082",
+          "name": "奥克股份",
+          "reference_price": 6.34,
+          "rank": 2,
+          "score": 65,
+          "reference_time": "20261230 14:50",
+          "data_quality": {
+            "confidence": "MEDIUM",
+            "missing_fields": [
+              "theme_names_kpl",
+              "hot_ths_normal_rank",
+              "hot_xq_resou_rank",
+              "hot_tdx_resou_rank",
+              "historical_pattern_window_lt_20"
+            ],
+            "vwap_conflict": false,
+            "unit_validation": "PASS",
+            "source_latest_time": "20261230 1450"
+          },
+          "execution_constraints": {
+            "up_limit": 7.39,
+            "down_limit": 4.93
+          }
+        }
+      ],
+      "source_snapshot_sha256": "4c84588afb188d2107b2543eed9368b18dfab9475dfe5c0e57e606e9ebf63d08",
+      "snapshot_time": "2026-12-30T14:50:10.659740+08:00",
+      "recorded_at_cn": "2026-12-30T14:50:10.671102+08:00",
+      "run_context": "LIVE_EXPERIMENT",
+      "market_regime": "ABOVE_MA5",
+      "actual_fill": false,
+      "gpt_confirmed": false,
+      "timing_note": "Locked with original 14:50 snapshot"
     }
   ],
   "attempts": [
@@ -16601,8 +16667,8 @@
     }
   ],
   "summary": {
-    "machine_proposal_count": 92,
-    "unobserved_proposal_count": 0,
+    "machine_proposal_count": 94,
+    "unobserved_proposal_count": 2,
     "complete_observation_count": 92,
     "missing_observation_count": 0,
     "retrospective_sample_count": 12,
