@@ -4,45 +4,6 @@
   "minimum_observation_days": 20,
   "records": [
     {
-      "trade_date": "20261008",
-      "strategy_group": "A",
-      "market_regime": "WITHIN_MINUS_1PCT_MA5",
-      "market_gate_details": {
-        "ma5": {
-          "actual": 3807.34,
-          "threshold": 3838.39606,
-          "operator": ">",
-          "source_time": "2026-10-08T14:50:03+08:00"
-        },
-        "major_index_drop": {
-          "actual": {
-            "000001.SH": -0.9073,
-            "399001.SZ": -2.3086,
-            "399006.SZ": -3.4861
-          },
-          "threshold": -2,
-          "operator": ">",
-          "source_time": "2026-10-08T14:50:03+08:00"
-        }
-      },
-      "gate_decision": "NO_TRADE",
-      "candidate_codes": [],
-      "score": null,
-      "primary_code": null,
-      "reference_price": null,
-      "selection_time": null,
-      "observation_count": 0,
-      "entry_evidence": {
-        "state": "REFERENCE_ONLY"
-      },
-      "state": "NO_CONFIRMED_ENTRY",
-      "reliable": false,
-      "exit_evidence": null,
-      "gross_return": null,
-      "estimated_net_return": null,
-      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
-    },
-    {
       "trade_date": "20261009",
       "strategy_group": "A",
       "market_regime": "WITHIN_MINUS_1PCT_MA5",
@@ -10577,13 +10538,224 @@
       "gross_return": null,
       "estimated_net_return": null,
       "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261231",
+      "strategy_group": "A",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.010387789325785324,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5587,
+          "valid_trading_stocks": 5580,
+          "advance": 4657,
+          "decline": 815,
+          "flat": 108,
+          "advance_ratio": 0.8345878136200717,
+          "total_amount_yuan": 1242059681400.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "active_listing_metadata_unconfirmed": 2
+          }
+        },
+        "turnover": {
+          "actual": 1242059681400.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.8345878136200717,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "PASS",
+      "candidate_codes": [
+        "002081",
+        "000815",
+        "002777",
+        "000977",
+        "300239",
+        "300588",
+        "301058",
+        "301638",
+        "002723",
+        "300061"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 0,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261231",
+      "strategy_group": "B",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.010387789325785324,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5587,
+          "valid_trading_stocks": 5580,
+          "advance": 4657,
+          "decline": 815,
+          "flat": 108,
+          "advance_ratio": 0.8345878136200717,
+          "total_amount_yuan": 1242059681400.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "active_listing_metadata_unconfirmed": 2
+          }
+        },
+        "turnover": {
+          "actual": 1242059681400.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.8345878136200717,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "PASS",
+      "candidate_codes": [
+        "002081",
+        "000815",
+        "002777",
+        "000977",
+        "300239",
+        "300588",
+        "301058",
+        "301638",
+        "002723",
+        "300061"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 0,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
+    },
+    {
+      "trade_date": "20261231",
+      "strategy_group": "C",
+      "market_regime": "ABOVE_MA5",
+      "market_gate_details": {
+        "shanghai_ma5_distance": 0.010387789325785324,
+        "a_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_gate": {
+          "ma5": true,
+          "turnover": true,
+          "major_index_drop": true,
+          "advance_ratio": true
+        },
+        "b_ma5_operator": "(price / ma5_live - 1) >= -0.01",
+        "major_index_risk": true,
+        "turnover_risk": true,
+        "breadth_risk": true,
+        "unknown_gates": [],
+        "market": {
+          "universe": 5587,
+          "valid_trading_stocks": 5580,
+          "advance": 4657,
+          "decline": 815,
+          "flat": 108,
+          "advance_ratio": 0.8345878136200717,
+          "total_amount_yuan": 1242059681400.0,
+          "excluded_counts": {
+            "no_trade": 7,
+            "active_listing_metadata_unconfirmed": 2
+          }
+        },
+        "turnover": {
+          "actual": 1242059681400.0,
+          "threshold": 700000000000
+        },
+        "advance_ratio": {
+          "actual": 0.8345878136200717,
+          "threshold": 0.35
+        }
+      },
+      "gate_decision": "MACHINE_PROPOSAL_OBSERVATION",
+      "candidate_codes": [
+        "002081",
+        "000815"
+      ],
+      "score": null,
+      "primary_code": null,
+      "reference_price": null,
+      "selection_time": null,
+      "observation_count": 2,
+      "entry_evidence": {
+        "state": "REFERENCE_ONLY"
+      },
+      "state": "NO_CONFIRMED_ENTRY",
+      "reliable": false,
+      "exit_evidence": null,
+      "gross_return": null,
+      "estimated_net_return": null,
+      "data_quality": "NO_GPT_SELECTION_OR_EXECUTABLE_ENTRY_EVIDENCE"
     }
   ],
   "comparison": {
     "A": {
       "sample_days": 60,
-      "allowed_trading_days": 11,
-      "allowed_day_ratio": 0.18333333333333332,
+      "allowed_trading_days": 12,
+      "allowed_day_ratio": 0.2,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
       "observation_proposal_count": 0,
@@ -10600,13 +10772,13 @@
       "conclusion": "INSUFFICIENT_SAMPLE_NO_STRATEGY_SUPERIORITY_CLAIM"
     },
     "B": {
-      "sample_days": 52,
-      "allowed_trading_days": 22,
-      "allowed_day_ratio": 0.4230769230769231,
+      "sample_days": 53,
+      "allowed_trading_days": 23,
+      "allowed_day_ratio": 0.4339622641509434,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
       "observation_proposal_count": 0,
-      "unreliable_or_incomplete_count": 52,
+      "unreliable_or_incomplete_count": 53,
       "win_rate": null,
       "average_net_return": null,
       "payoff_ratio": null,
@@ -10619,13 +10791,13 @@
       "conclusion": "INSUFFICIENT_SAMPLE_NO_STRATEGY_SUPERIORITY_CLAIM"
     },
     "C": {
-      "sample_days": 52,
+      "sample_days": 53,
       "allowed_trading_days": 0,
       "allowed_day_ratio": 0.0,
       "modelled_entry_count": 0,
       "completed_reliable_modelled_count": 0,
-      "observation_proposal_count": 94,
-      "unreliable_or_incomplete_count": 52,
+      "observation_proposal_count": 96,
+      "unreliable_or_incomplete_count": 53,
       "win_rate": null,
       "average_net_return": null,
       "payoff_ratio": null,
@@ -10654,9 +10826,9 @@
   "automated_trading": false,
   "observation_progress": {
     "first_observed_trade_date": "20261020",
-    "last_observed_trade_date": "20261230",
-    "observed_sessions": 52,
-    "consecutive_usable_sessions": 12,
+    "last_observed_trade_date": "20261231",
+    "observed_sessions": 53,
+    "consecutive_usable_sessions": 13,
     "target_sessions": 20,
     "missing_sessions": [],
     "degraded_sessions": [
