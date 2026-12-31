@@ -1,37 +1,27 @@
 {
   "schema": "ashare-experiment-exit-v1",
   "strategy_version": "V1.2",
-  "trade_date": "20261230",
-  "selection_trade_date": "20261229",
-  "cutoff": "0955",
-  "retrieved_at_cn": "2026-12-30T09:55:05.407996+08:00",
+  "trade_date": "20261231",
+  "selection_trade_date": "20261230",
+  "cutoff": "0950",
+  "retrieved_at_cn": "2026-12-31T09:50:05.784885+08:00",
   "positions": [],
-  "api_calls_used": 1,
+  "api_calls_used": 0,
   "error": null,
   "automated_trading": false,
   "run_context": "LIVE_EXPERIMENT",
-  "request_summary": [
-    {
-      "interface": "minute",
-      "started": "2026-12-30T09:55:05+08:00",
-      "finished": "2026-12-30T09:55:05+08:00",
-      "http_status": 200,
-      "rows": 12,
-      "error": null,
-      "duration_seconds": 0.276
-    }
-  ],
+  "request_summary": [],
   "morning_budget_reservation": "DYNAMIC_RESERVE_MIN_10_RESEARCH_CEILING_90",
   "selection_audit": {
     "schema": "ashare-experiment-selection-audit-v1",
     "strategy_version": "V1.2",
-    "checked_at_cn": "2026-12-30T09:49:45.355638+08:00",
-    "trade_date": "20261229",
+    "checked_at_cn": "2026-12-31T09:49:45.357693+08:00",
+    "trade_date": "20261230",
     "groups": {
       "A": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "6182d6914fd6e169277dd53567f73a589e3337194744b9244772bd7bba4509b2",
+        "expected_snapshot_sha256": "14eaa9824d6506d58ff05eb40e6a411b3020a660eb498781f3ae65d1ca976cda",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -39,7 +29,7 @@
       "BC": {
         "state": "MANUAL_CHECKPOINT_PENDING",
         "reason": "INTENTIONAL_CONVERSATION_RECORD_MODE",
-        "expected_snapshot_sha256": "c6592a2e6ea2902360dd51d5759e8ae4496c38bf7268cb2ccf174d6353cfc389",
+        "expected_snapshot_sha256": "4c84588afb188d2107b2543eed9368b18dfab9475dfe5c0e57e606e9ebf63d08",
         "execution_eligible": false,
         "github_read_receipt": null,
         "automatic_github_selection_required": false
@@ -55,17 +45,17 @@
     "market_data_health": {
       "A": {
         "state": "USABLE",
-        "trade_date": "20261229",
+        "trade_date": "20261230",
         "run_context": "LIVE",
-        "snapshot_sha256": "6182d6914fd6e169277dd53567f73a589e3337194744b9244772bd7bba4509b2",
-        "data_quality_state": "COMPLETE_FOR_FAILED_GATE",
+        "snapshot_sha256": "14eaa9824d6506d58ff05eb40e6a411b3020a660eb498781f3ae65d1ca976cda",
+        "data_quality_state": "USABLE_WITH_EXPECTED_LIMITATIONS",
         "selection_state_used_as_market_health": false
       },
       "BC": {
         "state": "USABLE",
-        "trade_date": "20261229",
+        "trade_date": "20261230",
         "run_context": "LIVE_EXPERIMENT",
-        "snapshot_sha256": "c6592a2e6ea2902360dd51d5759e8ae4496c38bf7268cb2ccf174d6353cfc389",
+        "snapshot_sha256": "4c84588afb188d2107b2543eed9368b18dfab9475dfe5c0e57e606e9ebf63d08",
         "data_quality_state": "USABLE_WITH_DECLARED_LIMITATIONS",
         "selection_state_used_as_market_health": false
       }
@@ -77,7 +67,7 @@
   },
   "data_quality": {
     "state": "AWAITING_VALID_GPT_SELECTION",
-    "minute_cutoff": "0955",
+    "minute_cutoff": "0950",
     "later_prices_never_inferred": true
   }
 }
